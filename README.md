@@ -25,14 +25,13 @@ https://serendiquest.onrender.com/
 - Progress Logging: Save your journey with star ratings, short written reflections, and the option to upload a photo to capture the moment of your journey.
 
 ### User Profile & History
-Quest Archive: A detailed list of all past adventures, including the original map route, completion date, and quest details.
-Search & Filter: Easily locate specific memories by filtering quests by date or "Favorites."
-Social Sharing: Export and share your completed quests with friends or the community.
-Personalization: Manage your identity with a customizable bio, profile picture, and account settings.
+- Quest Archive: A detailed list of all past adventures, including the original map route, completion date, and quest details.
+- Search & Filter: Easily locate specific memories by filtering quests by date or "Favorites."
+- Social Sharing: Export and share your completed quests with friends or the community.
+- Personalization: Manage your identity with a customizable bio, profile picture, and account settings.
 
 ### Social Features
-Friend System: Connect with other adventurers.
-User Discovery: Find friends using a dedicated search bar and manage your growing friend list.
+- Friend System: Connect with other adventurers. Find friends using a dedicated search bar and manage your growing friend list.
 
 ---
 
