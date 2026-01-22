@@ -1,4 +1,6 @@
 # SerendiQuest 
+*This project was developed collaboratively by a team of four; responsibilities spanned frontend development, backend APIs, authentication, and deployment.*    
+
 An AI-powered location-based adventure web app that serves to create personalized, location-based adventures with prompts to encourage users to explore their surroundings in creative and unexpected ways. We integrate Gemini AI for our quest-generating feature through API calls. Users are able to customize their adventure preferences, such as distance, duration, start and end locations, or generate a completely random quest. 
 
 ---
